@@ -199,13 +199,3 @@ Run tests with:
 cd backend
 pytest
 ```
-
-## Resume-Friendly Summary
-
-If you want to describe this project on a resume, a strong summary is:
-
-> Built a full-stack clinical AI assistant using React, FastAPI, PostgreSQL, `pgvector`, and Gemini, with retrieval-augmented generation over biomedical sources, session-based doctor workflows, and automated response quality auditing.
-
-## Current Status
-
-Curamind is best described as a strong prototype or portfolio project for clinical AI and RAG workflows. It already demonstrates meaningful backend, frontend, retrieval, and evaluation work, while still leaving room for production hardening, documentation expansion, and deployment polish.
